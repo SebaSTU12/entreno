@@ -1,0 +1,7 @@
+{
+  "name": "entreno-frontend",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
